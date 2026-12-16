@@ -1,6 +1,6 @@
 # symfony-entity-transfer
 
-Version: 3.0.8
+Version: 3.0.9
 
 Import and export of Doctrine entities as files: references between them, unique reuse, one transaction per root, dry runs
 
