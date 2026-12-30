@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-entity-transfer",
   "description": "Import and export of Doctrine entities as files: references between them, unique reuse, one transaction per root, dry runs",
-  "version": "3.0.12",
+  "version": "3.0.13",
   "type": "symfony-bundle",
   "license": "MIT",
   "require": {
